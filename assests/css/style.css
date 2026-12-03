@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+
+@keyframes glow {
+    0% {box-shadow: 4px 4px 10px rgb(0, 220, 0) , -4px -4px 10px rgb(0, 220, 0) , 4px -4px 10px rgb(0, 220, 0) , -4px 4px 10px rgb(0, 220, 0);}
+    25% {box-shadow: 1px 1px 2px rgb(0, 220, 0) , -1px -1px 2px rgb(0, 220, 0) , 1px -1px 2px rgb(0, 220, 0) , -1px 1px 2px rgb(0, 220, 0);}
+    50% {box-shadow: 4px 4px 10px rgb(0, 220, 0) , -4px -4px 10px rgb(0, 220, 0) , 4px -4px 10px rgb(0, 220, 0) , -4px 4px 10px rgb(0, 220, 0);}
+    75% {box-shadow: 1px 1px 2px rgb(0, 220, 0) , -1px -1px 2px rgb(0, 220, 0) , 1px -1px 2px rgb(0, 220, 0) , -1px 1px 2px rgb(0, 220, 0);}
+    100% {box-shadow: 4px 4px 10px rgb(0, 220, 0) , -4px -4px 10px rgb(0, 220, 0) , 4px -4px 10px rgb(0, 220, 0) , -4px 4px 10px rgb(0, 220, 0);}
+}
+
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+body {
+    position: relative;
+    font-family: "JetBrains Mono", monospace;
+    background-color: #000;
+    overflow: hidden;
+}
+
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#matrixCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    display: block;
+}
+
+.card {
+    position: absolute;
+    width: 400px;
+    height: 700px;
+    margin-top: 150px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: rgb(44, 44, 44);
+    border-radius: 10px;
+    animation: glow 2.5s ease-in-out infinite alternate;
+    z-index: 1;
+}
+
+.product-image img {
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.profile-image{
+    position: absolute;
+    top: 240px;
+    right: 20px;
+}
+
+.profile-image img {
+    width: 80px;
+    border: 2px solid white;
+    border-radius: 50%;
+    box-shadow: 1px 1px 10px , -1px -1px 10px;
+}
+
+.content .container {
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.content .header {
+    margin-bottom: 40px;
+}
+
+.content .header h2 {
+    color: rgb(194, 194, 194);
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+.content .header p {
+    color: #f7f7f7bf;
+}
+
+.content .header p .fa-tag {
+    color: rgb(122, 122, 122);
+}
+
+.content .description p {
+    color: rgb(194, 194, 194);
+    margin-bottom: 20px;
+    line-height: 1.4;
+    font-weight: normal;
+}
+
+.content .progress h4 {
+    font-weight: normal;
+    color: #f7f7f7bf;
+    font-size: 14px;
+}
+
+.content .progress h4 i {
+    color:rgb(0, 170, 0);
+    font-size: 16px;
+}
+
+.content .progress .progress-bar {
+    background-color: #fafafa2c;
+    height: 22px;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+.content .progress .progress-bar span {
+    display: block;
+    background-color: rgb(0, 170, 0);
+    height: 100%;
+    position: relative;
+    border-radius: 20px;
+}
+
+.content .info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    margin: 20px 30px 0;
+}
+
+.info .funded{
+    position: relative;
+    font-weight: 700;
+    font-size: 25px;
+    color: #f7f7f7bf;
+}
+
+.info .funded::before {
+    position: absolute;
+    content: "Funded";
+    font-size: 13px;
+    color: #a1a1a1bf;
+    top: 40px;
+    left: -2px;
+}
+
+.info .target{
+    position: relative;
+    font-weight: 700;
+    font-size: 25px;
+    color: #f7f7f7bf;
+}
+
+.info .target::before {
+    position: absolute;
+    content: "Target";
+    font-size: 13px;
+    color: #a1a1a1bf;
+    top: 40px;
+    left: 25px;
+}
+
+.info .days{
+    position: relative;
+    font-weight: 700;
+    font-size: 25px;
+    color: #f7f7f7bf;
+}
+
+.info .days::before {
+    position: absolute;
+    content: "Days to go";
+    font-size: 13px;
+    width: 100px;
+    color: #a1a1a1bf;
+    top: 40px;
+    left: -26px;
+}
